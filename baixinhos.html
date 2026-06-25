@@ -5,100 +5,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detector Acadêmico</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tds2026.css">
 </head>
 
 <body>
-
     <header>
-        <div class="container">
-            <h1>Detector Acadêmico</h1>
-            <p>Combate ao plágio e identificação de conteúdo gerado por Inteligência Artificial</p>
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-mark">DA</span>
+                <div>
+                    <h1>Detector Acadêmico</h1>
+                    <p>Originalidade e confiança para trabalhos acadêmicos.</p>
+                </div>
+            </div>
+            <nav>
+                <a href="#servicos">Serviços</a>
+                <a href="#estatisticas">Por que usar</a>
+                <a href="#contato" class="btn btn-secondary">Contato</a>
+            </nav>
         </div>
     </header>
 
     <section class="hero">
-        <div class="container">
-            <h2>Garanta a Originalidade dos Trabalhos Acadêmicos</h2>
-            <p>
-                Nossa plataforma auxilia instituições e professores na verificação
-                de autenticidade de textos acadêmicos.
-            </p>
-            <a href="#servicos" class="btn">Saiba Mais</a>
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="eyebrow">Solução de confiança</span>
+                <h2>Proteja a autenticidade dos seus trabalhos acadêmicos</h2>
+                <p>Analise textos com tecnologia de detecção de plágio e inteligência artificial para garantir
+                    qualidade, originalidade e segurança.</p>
+                <div class="hero-actions">
+                    <a href="#servicos" class="btn">Saiba Mais</a>
+                    <a href="#contato" class="btn btn-secondary">Demonstração</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <h3>Relatórios claros em minutos</h3>
+                    <p>Resultados fáceis de interpretar para professores, coordenadores e alunos.</p>
+                </div>
+            </div>
         </div>
     </section>
 
     <section id="servicos" class="servicos">
-        <div class="container">
-            <h2>Nossos Serviços</h2>
+        <div class="container section-header">
+            <span class="section-tag">Nossos Serviços</span>
+            <h2>Soluções completas para o ambiente acadêmico</h2>
+        </div>
+        <div class="cards">
+            <article class="card">
+                <h3>Detecção de Plágio</h3>
+                <p>Verificação inteligente em bases acadêmicas e conteúdo online para proteger a originalidade.</p>
+            </article>
+            <article class="card">
+                <h3>Análise de IA</h3>
+                <p>Identificação de padrões de texto gerado por inteligência artificial em trabalhos e relatórios.</p>
+            </article>
+            <article class="card">
+                <h3>Relatórios Detalhados</h3>
+                <p>Insights acionáveis e visualização simples para apoiar decisões pedagógicas.</p>
+            </article>
+        </div>
+    </section>
 
-            <div class="cards">
-
-                <div class="card">
-                    <h3>Detecção de Plágio</h3>
-                    <p>
-                        Comparação automática com bases acadêmicas e conteúdos online.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Análise de IA</h3>
-                    <p>
-                        Identificação de padrões associados à geração automática de texto.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Relatórios Detalhados</h3>
-                    <p>
-                        Resultados claros e completos para professores e pesquisadores.
-                    </p>
-                </div>
-
+    <section id="estatisticas" class="estatisticas">
+        <div class="container section-header light">
+            <span class="section-tag">Destaques</span>
+            <h2>Resultados que fazem a diferença</h2>
+        </div>
+        <div class="container stats">
+            <div class="stat-card">
+                <strong>98%</strong>
+                <p>Precisão na análise de conteúdo acadêmico</p>
+            </div>
+            <div class="stat-card">
+                <strong>5000+</strong>
+                <p>Documentos avaliados com confiança</p>
+            </div>
+            <div class="stat-card">
+                <strong>24/7</strong>
+                <p>Acesso contínuo à plataforma</p>
             </div>
         </div>
     </section>
 
-    <section class="estatisticas">
-        <div class="container">
-            <h2>Por que utilizar?</h2>
-
-            <div class="stats">
-                <div>
-                    <h3>98%</h3>
-                    <p>Precisão na análise textual</p>
-                </div>
-
-                <div>
-       git             <h3>5000+</h3>
-                    <p>Documentos avaliados</p>
-                </div>
-
-                <div>
-                    <h3>24/7</h3>
-                    <p>Disponibilidade da plataforma</p>
-                </div>
+    <section id="contato" class="contato">
+        <div class="container contact-wrapper">
+            <div class="contact-copy">
+                <span class="section-tag">Contato</span>
+                <h2>Solicite uma demonstração</h2>
+                <p>Preencha o formulário e nós entraremos em contato para agendar uma apresentação personalizada.</p>
             </div>
-        </div>
-    </section>
-
-    <section class="contato">
-        <div class="container">
-            <h2>Solicite uma Demonstração</h2>
-
-            <form>
-                <input type="text" placeholder="Nome Completo">
-                <input type="email" placeholder="E-mail">
-                <textarea placeholder="Sua mensagem"></textarea>
-                <button type="submit">Enviar</button>
+            <form class="contact-form">
+                <label>
+                    <span>Nome Completo</span>
+                    <input type="text" placeholder="Seu nome" required>
+                </label>
+                <label>
+                    <span>E-mail</span>
+                    <input type="email" placeholder="seu@email.com" required>
+                </label>
+                <label>
+                    <span>Mensagem</span>
+                    <textarea placeholder="Conte-nos sobre sua necessidade" required></textarea>
+                </label>
+                <button type="submit" class="btn">Enviar</button>
             </form>
         </div>
     </section>
 
     <footer>
-        <p>© 2026 Detector Acadêmico - Todos os direitos reservados.</p>
+        <div class="container footer-inner">
+            <p>© 2026 Detector Acadêmico. Todos os direitos reservados.</p>
+        </div>
     </footer>
-
 </body>
 
 </html>
